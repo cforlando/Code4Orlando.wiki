@@ -1,8 +1,6 @@
-Welcome to the Code4Orlando wiki!
-
 # Introduction
 
-Here you will find information, guides and resources about Code for Orlando brigade leadership and organization.
+Welcome to the Code4Orlando wiki! Here you will find information, guides and resources about Code for Orlando brigade leadership and organization.
 
 ## Guides
 
