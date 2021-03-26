@@ -8,4 +8,4 @@ Welcome to the Code4Orlando wiki! Here you will find information, guides and res
 
 * Branding
 * Content
-* [Issue Labels](https://github.com/cforlando/Code4Orlando/wiki/Tasks#labels) 
+* [Issue Labels](https://github.com/cforlando/Code4Orlando/wiki/Issues#labels) 
